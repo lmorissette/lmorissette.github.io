@@ -13,6 +13,46 @@
 	
 <script id="DI-Journey-8AMAAGhnZTMyR9QcAAB5Q3ZLYULuCAAA" type="text/javascript" src="https://t.ofsys.com/js/Journey/1/8AMAAGhnZTMyR9QcAAB5Q3ZLYULuCAAA/DI.Journey-min.js"></script>
 </script>
+	</script>
+<script type="text/javascript">	
+	$(function ()
+	{		
+		$.getScript('http://' + getServer() +'/js/Journey/1/8AMAAGhnZTMyR9QcAAB5Q3ZLYUKTCAAA/DI.Journey-min.js');
+		
+	});
+	function OFSYS_Tracking_onload()
+	{		
+		track("lmorissette3@dialoginsight.com");
+		track("quacodeuien+lynesdk@gmail.com");
+	}
+
+	function resetStorage()
+	{
+		localStorage.clear();
+		sessionStorage.clear();
+	}	
+
+	function track(email)
+	{
+		resetStorage();
+		DI.Journey.Set("f_EMail", email);
+		DI.Journey.Track();
+	}
+
+	function getServer()
+	{
+		var server = 't.ofsys.com';
+		var urlParams = new URLSearchParams(window.location.search);
+		var entries = urlParams.entries();
+
+		for(pair of entries) 
+		{ 
+			if(pair[0] === 'server')
+				server = pair[1];
+		}
+
+		return server;
+	}
 <h3> QAMTL [1008]  - _QA_Email_Key [7380]</h3>
 
 
@@ -21,6 +61,9 @@
  <br /> 
 
 <h2 style="color: #FF6600;">Marketing auto Envoi de WebPush </h2>
+
+	<p>"lmorissette3@dialoginsight.com"
+	"quacodeuien+lynesdk@gmail.com"</p>
  
  
 </body>
